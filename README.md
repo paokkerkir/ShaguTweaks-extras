@@ -1,6 +1,6 @@
 # ShaguTweaks-extras
 
-***UPDATED FOR Octo 1.17.2 COMPATIBILITY*** 
+***UPDATED FOR Octo 1.17.3 COMPATIBILITY*** 
 
 This addon extends the capabilities of [ShaguTweaks](https://github.com/shagu/ShaguTweaks) by offering optional modules that can be easily toggled on or off. The new features integrate fully with the "Advanced Options" panel, providing a seamless experience.
 
