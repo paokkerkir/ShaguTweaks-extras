@@ -1,6 +1,6 @@
 # ShaguTweaks-extras
 
-***UPDATED FOR TWOW 1.18.1 COMPATIBILITY - REVEAL UNEXPLORED FIX*** 
+***UPDATED FOR Octo 1.17.2 COMPATIBILITY*** 
 
 This addon extends the capabilities of [ShaguTweaks](https://github.com/shagu/ShaguTweaks) by offering optional modules that can be easily toggled on or off. The new features integrate fully with the "Advanced Options" panel, providing a seamless experience.
 
